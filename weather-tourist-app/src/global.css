@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+#root {
+  background-color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  background-image: 
+    linear-gradient(to right, rgba(0, 0, 0, 0.100) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 0, 0, 0.100) 1px, transparent 1px);
+  background-size: 30px 30px;;
+}
+
+/* Input focus style */
+input:focus {
+  outline: none !important;
+  box-shadow: none !important;
+  border: 1px solid #0000 !important; /* Blue accent */
+}
+
+/* Card styles */
+.boxy {
+  background-color: #112240; /* Slightly lighter navy */
+  color: #e6edf3;
+  border-radius: 20px;
+}
+
+.btext {
+  color: #e6edf3;
+  
+}
+
+.boxh {
+  background-color: #e6edf3; /* Light for header contrast */
+  color: #0a192f; /* Dark text */
+  font-weight: 100;
+}
+
+/* Buttons */
+.btn-outline-light {
+  border-color: #e6edf3;
+  color: #e6edf3;
+}
+
+.btn-outline-light:hover {
+  background-color: #ffffff; /* Soft blue hover */
+  color: #0a192f;
+  transition: 0.2s;
+}
+
+/* Title color */
+.tcolor {
+  color: #ffffff;
+  background-color: #112240; /* Strong blue for titles */
+}
+
+/* List items (overflow fix) */
+.list-group-item {
+  background-color: transparent;
+}
+
+/* Small box */
+.sbox {
+  background-color: #112240;
+  color: #e6edf3;
+}
+
+.sbox:hover {
+  background-color: #000000;
+  color: #ffffff;
+  transition: 0.2s;
+}
